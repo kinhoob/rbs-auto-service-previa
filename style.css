@@ -125,3 +125,4 @@ address{font-style:normal;color:var(--sv);margin-bottom:2rem;font-size:1.15rem}
 }
 @media(max-width:600px){.cards{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.g1,.g4,.g5{grid-column:span 2}.g2,.g3{grid-column:span 1}.brands li{font-size:1.1rem;padding:1.1rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.tags li{opacity:1}}
+.foot nav+a,.foot div>a{display:inline-flex;align-items:center;gap:.45rem}
