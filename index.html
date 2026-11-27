@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RBS Auto Service | Especialistas Stellantis em Recife</title>
+<meta name="description" content="Oficina em Recife especializada em Fiat, Jeep, RAM, Dodge, Chrysler e Peugeot: injeção eletrônica, câmbio, motor, elétrica e freios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ============ SVG: RODA (reutilizada via <use>) ============
+     Para usar foto real: troque <svg class="wheel"> por <img src="assets/roda.png"> (PNG com fundo transparente) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gTire" cx="50%" cy="50%" r="50%"><stop offset=".86" stop-color="#050506"/><stop offset=".95" stop-color="#1a1c20"/><stop offset="1" stop-color="#050506"/></radialGradient>
+    <linearGradient id="gAlloy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4e6e9"/><stop offset=".45" stop-color="#8d9298"/><stop offset="1" stop-color="#3b3e43"/></linearGradient>
+    <radialGradient id="gDisc" cx="50%" cy="50%" r="50%"><stop offset=".5" stop-color="#2a2d31"/><stop offset=".9" stop-color="#6b7077"/><stop offset="1" stop-color="#2a2d31"/></radialGradient>
+    <path id="spoke" d="M-13 -34 L-24 -118 Q0 -124 24 -118 L13 -34 Z"/>
+    <symbol id="wheel" viewBox="-130 -130 260 260">
+      <circle r="128" fill="url(#gTire)"/>
+      <circle r="112" fill="none" stroke="#2c2f34" stroke-width="1" stroke-dasharray="2 5"/>
+      <circle r="106" fill="url(#gAlloy)"/><circle r="97" fill="#0b0c0e"/>
+      <circle r="88" fill="url(#gDisc)"/><circle r="70" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="1.5 4"/>
+      <g fill="url(#gAlloy)" stroke="#16181b" stroke-width="1.2">
+        <use href="#spoke"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/>
+      </g>
+      <circle r="36" fill="url(#gAlloy)" stroke="#16181b" stroke-width="2"/><circle r="26" fill="#14161a"/>
+      <circle r="26" fill="none" stroke="#C82025" stroke-width="2.5"/><circle r="10" fill="#B9BDC2"/>
+      <g fill="#0b0c0e"><circle cx="0" cy="-31" r="2.4"/><circle cx="29.5" cy="-9.6" r="2.4"/><circle cx="18.2" cy="25" r="2.4"/><circle cx="-18.2" cy="25" r="2.4"/><circle cx="-29.5" cy="-9.6" r="2.4"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="header" id="header">
+  <a class="brand" href="#inicio" aria-label="RBS Auto Service - início"><img src="logo.png" alt="RBS Auto Service"></a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#inicio">Início</a><a href="#especialidades">Especialidades</a><a href="#servicos">Serviços</a><a href="#estrutura">Estrutura</a><a href="#contato">Contato</a>
+    <a class="btn btn-sm" href="https://airgo.bio/rbsautoservice" target="_blank" rel="noopener"><span>Agendar</span></a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <!-- TROCAR: foto cinematográfica em assets/hero.jpg -->
+  <div class="hero-bg" style="--img:url(assets/hero.jpg)"></div>
+  <div class="hero-redline" aria-hidden="true"></div>
+  <svg class="wheel hero-wheel" aria-hidden="true"><use href="#wheel"/></svg>
+  <div class="hud" aria-hidden="true"><span>RPM</span><span>ABS</span><span>ECU</span></div>
+  <div class="wrap hero-copy">
+    <p class="kicker">RBS Auto Service | Recife - PE</p>
+    <h1><span class="ln"><span>Engenharia e precisão</span></span><span class="ln"><span>para quem exige mais</span></span><span class="ln"><span>do seu veículo.</span></span></h1>
+    <p class="lead">Especialistas em manutenção automotiva, diagnóstico e soluções para veículos Fiat, Jeep, RAM, Dodge, Chrysler e Peugeot.</p>
+    <div class="actions"><a class="btn" href="#servicos"><span>Conheça nossos serviços</span></a><a class="btn btn-ghost" href="https://airgo.bio/rbsautoservice" target="_blank" rel="noopener"><span>Agendar atendimento</span></a></div>
+  </div>
+  <div class="scrollcue" aria-hidden="true"><i></i></div>
+</section>
+
+<!-- ============ STELLANTIS ============ -->
+<section class="sec" id="especialidades">
+  <div class="wrap split">
+    <div>
+      <h2 data-reveal>Conhecimento técnico. Precisão em cada detalhe.</h2>
+      <p data-reveal>Especialização em veículos do grupo Stellantis, com atendimento voltado à manutenção, diagnóstico e desempenho dos sistemas automotivos.</p>
+    </div>
+    <ul class="brands" data-reveal><li>Fiat</li><li>Jeep</li><li>RAM</li><li>Dodge</li><li>Chrysler</li><li>Peugeot</li></ul>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track"><span>FIAT</span><span>JEEP</span><span>RAM</span><span>DODGE</span><span>CHRYSLER</span><span>PEUGEOT</span><span>FIAT</span><span>JEEP</span><span>RAM</span><span>DODGE</span><span>CHRYSLER</span><span>PEUGEOT</span></div></div>
+</section>
+
+<!-- ============ SERVIÇOS ============ -->
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <h2 data-reveal>Soluções para cada sistema do seu veículo.</h2>
+    <!-- TROCAR: --img de cada card por fotos reais em assets/ -->
+    <div class="cards">
+      <article class="card" style="--img:url(assets/injecao.jpg)"><div class="ph"></div><b>01</b><h3>Injeção eletrônica</h3><p>Diagnóstico e manutenção dos sistemas de injeção eletrônica.</p></article>
+      <article class="card" style="--img:url(assets/cambio.jpg)"><div class="ph"></div><b>02</b><h3>Câmbio</h3><p>Serviços especializados nos sistemas de transmissão.</p></article>
+      <article class="card" style="--img:url(assets/motor.jpg)"><div class="ph"></div><b>03</b><h3>Motor</h3><p>Manutenção e cuidados com o conjunto mecânico.</p></article>
+      <article class="card" style="--img:url(assets/eletrica.jpg)"><div class="ph"></div><b>04</b><h3>Elétrica</h3><p>Diagnóstico e manutenção dos sistemas elétricos automotivos.</p></article>
+      <article class="card" style="--img:url(assets/freios.jpg)"><div class="ph"></div><b>05</b><h3>Freios</h3><p>Inspeção e manutenção dos sistemas de frenagem.</p></article>
+      <article class="card" style="--img:url(assets/outros.jpg)"><div class="ph"></div><b>06</b><h3>Outros serviços</h3><p>Atendimento para outras necessidades automotivas.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RODA + SCROLL ============ -->
+<section class="perf" id="performance">
+  <div class="perf-stage">
+    <svg class="grid-bg" aria-hidden="true"><defs><pattern id="pg" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern></defs><rect width="100%" height="100%" fill="url(#pg)"/></svg>
+    <svg class="wheel perf-wheel" aria-hidden="true"><use href="#wheel"/></svg>
+    <ul class="tags" aria-hidden="true">
+      <li style="--x:12%;--y:26%">01 · Aro</li><li style="--x:74%;--y:20%">02 · Disco</li><li style="--x:80%;--y:68%">03 · Cubo</li><li style="--x:10%;--y:72%">04 · Pneu</li>
+    </ul>
+    <div class="perf-copy"><h2>Cada componente importa.</h2><p>Precisão, conhecimento técnico e atenção aos detalhes fazem a diferença no cuidado com seu veículo.</p></div>
+  </div>
+</section>
+
+<!-- ============ DIAGNÓSTICO ============ -->
+<section class="sec" id="diagnostico">
+  <div class="wrap split diag">
+    <div>
+      <h2 data-reveal>Diagnóstico preciso. Manutenção responsável.</h2>
+      <p data-reveal>Tecnologia e conhecimento técnico a serviço da saúde do seu veículo, do diagnóstico à manutenção.</p>
+    </div>
+    <!-- TROCAR: foto real em assets/diagnostico.jpg -->
+    <figure class="mask" style="--img:url(assets/diagnostico.jpg)"><div class="ph par"></div>
+      <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M10 30H60L75 15H140" /><path d="M10 90H50L65 105H130"/><circle cx="140" cy="15" r="3"/><circle cx="130" cy="105" r="3"/></svg>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="sec" id="estrutura">
+  <div class="wrap">
+    <h2 data-reveal>Por dentro da RBS.</h2>
+    <!-- TROCAR: fotos reais da oficina em assets/galeria-1.jpg ... galeria-5.jpg (imagens ilustrativas até lá) -->
+    <div class="gal">
+      <figure class="mask g1" style="--img:url(assets/galeria-1.jpg)"><div class="ph par"></div></figure>
+      <figure class="mask g2" style="--img:url(assets/galeria-2.jpg)"><div class="ph par"></div></figure>
+      <figure class="mask g3" style="--img:url(assets/galeria-3.jpg)"><div class="ph par"></div></figure>
+      <figure class="mask g4" style="--img:url(assets/galeria-4.jpg)"><div class="ph par"></div></figure>
+      <figure class="mask g5" style="--img:url(assets/galeria-5.jpg)"><div class="ph par"></div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta" id="contato">
+  <div class="hero-bg" style="--img:url(assets/cta.jpg)"></div>
+  <div class="wrap">
+    <h2 data-reveal>Seu veículo merece atenção especializada.</h2>
+    <p data-reveal>Conte com a experiência da RBS AUTO SERVICE para cuidar do seu veículo.</p>
+    <div class="actions"><a class="btn" href="https://airgo.bio/rbsautoservice" target="_blank" rel="noopener"><span>Solicitar atendimento</span></a><a class="btn btn-ghost" href="https://www.instagram.com/rbs_autoservice/" target="_blank" rel="noopener"><span>Instagram</span></a></div>
+  </div>
+</section>
+
+<!-- ============ LOCALIZAÇÃO ============ -->
+<section class="sec" id="localizacao">
+  <div class="wrap split">
+    <div>
+      <h2 data-reveal>Estamos em Recife.</h2>
+      <address data-reveal>Rua Antônio Cardoso da Fonte, 710<br>Imbiribeira — Recife, PE<br>CEP 51170-620</address>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Ant%C3%B4nio+Cardoso+da+Fonte+710+Imbiribeira+Recife+PE" target="_blank" rel="noopener"><span>Como chegar</span></a>
+    </div>
+    <iframe class="map" title="Mapa da RBS Auto Service" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Ant%C3%B4nio+Cardoso+da+Fonte+710+Imbiribeira+Recife+PE&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <div><img src="logo.png" alt="RBS Auto Service" width="150"><p>RBS AUTO SERVICE<br>Especialistas Stellantis</p></div>
+    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#especialidades">Especialidades</a><a href="#servicos">Serviços</a><a href="#estrutura">Estrutura</a><a href="#contato">Contato</a></nav>
+    <div><a href="https://www.instagram.com/rbs_autoservice/" target="_blank" rel="noopener">@rbs_autoservice</a><p>Rua Antônio Cardoso da Fonte, 710<br>Imbiribeira — Recife, PE</p></div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> RBS Auto Service. Todos os direitos reservados.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
